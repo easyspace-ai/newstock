@@ -1,0 +1,13 @@
+python-dotenv>=1.0.1
+fastapi>=0.116.1
+uvicorn>=0.35.0
+sqlalchemy>=2.0.48
+pydantic>=2.11.0
+pandas>=2.3.0
+requests>=2.32.4
+akshare>=1.16.80
+baostock>=0.8.9
+stockstats>=0.6.5
+vnpy>=4.0.0
+vnpy_ctastrategy>=1.0.0
+vnpy_ctabacktester>=1.0.0
